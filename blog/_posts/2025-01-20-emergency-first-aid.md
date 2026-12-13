@@ -1,5 +1,6 @@
 ---
 layout: default
+published: false
 title: "응급상황별 기본 응급처치 방법 완벽 가이드"
 date: 2025-01-20
 category: "응급의료"
